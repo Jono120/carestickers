@@ -7,8 +7,9 @@
 > [!TIP]
 > **Support development** — CareStickers is still in active development. If the app helps you or your whānau, you can help fund ongoing work if you would like to support a solo team consider using:
 >
-> - [Ko-fi](https://ko-fi.com/jono420)
-> - [Buy Me a Coffee](https://www.buymeacoffee.com/jono420)
+> [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/F1F61V9XSE)
+>
+> <a href="https://www.buymeacoffee.com/jono420" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" style="height: 45px !important; !important;" ></a>
 
 
 [![Supabase Deployment](https://github.com/Jono120/brat-tamer/actions/workflows/supabase.yml/badge.svg)](https://github.com/Jono120/brat-tamer/actions/workflows/supabase.yml)
